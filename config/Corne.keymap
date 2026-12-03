@@ -168,12 +168,12 @@
 // -----------------------------------------------------------------------------------------
 // |      |     |     |     |     |     |   | PRTSC|  7  |  8  |  9  |     |      |
 // |      |     |     |     |     |     |   |     |  4  |  5  |  6  |     |      |
-// |      |     |     |     |     |     |   |     |  1  |  2  |  3  |     |      |
+// |      |     |     |     |     |     |   |     |  1  |  2  |  3  |  .  |      |
 //                    |     |     |     |   |     |     |  0  |
                         bindings = <
    &trans &trans &trans &trans &trans &trans   &kp PSCRN &kp N7 &kp N8 &kp N9 &trans &trans
    &trans &trans &trans &trans &trans &trans   &trans &kp N4 &kp N5 &kp N6 &trans &trans
-   &trans &trans &trans &trans &trans &trans   &trans &kp N1 &kp N2 &kp N3 &trans &trans
+   &trans &trans &trans &trans &trans &trans   &trans &kp N1 &kp N2 &kp N3 &kp DOT &trans
                          &trans &trans &trans   &trans &trans &kp N0
                         >;
                 display-name = "NUMPAD";
